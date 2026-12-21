@@ -1,0 +1,6 @@
+{
+  "name": "SceneTrace AI",
+  "description": "Multimodal forensic scene analysis workbench that detects visual clues, draws bounding boxes, and separates observed evidence from speculative chronological reconstructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
